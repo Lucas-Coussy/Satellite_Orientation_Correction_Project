@@ -51,3 +51,23 @@ To find such a $u$, the approach is to solve the Hamilton Jacobi Equation of our
 
 # Of our particular case
 
+Our particular case is as displayed in this schema :
+
+![](image/physic_context.jpeg) 
+
+We see our problem is essentially a difference between the orientation of the rotating referential $ (u,v) $  and the referential of our satellite $ (w,z) $.
+
+Thus we decided our state to be :
+
+$$
+\begin{equation} 
+x = 
+\begin{pmatrix}
+\dot{e} \\
+e \\
+\end{pmatrix}
+
+\end{equation} 
+$$
+
+where $ e = \theta - \phi $.

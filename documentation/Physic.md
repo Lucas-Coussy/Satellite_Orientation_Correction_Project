@@ -93,3 +93,4 @@ $$
 \end{equation*}
 $$
 
+Then a first thing to notice is that the second equation of our system is the derivative of $ r^{2} \frac{d\varphi}{dt} $, we thus deduce that that quantity is equal to a constant $c \in \mathbb{R}$.
