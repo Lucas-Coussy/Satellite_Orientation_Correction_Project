@@ -71,3 +71,43 @@ e \\
 $$
 
 where $ e = \theta - \phi $.
+
+From this we deduce that $\dot{e} = \dot{\theta} - \dot{\phi} $ and $ \ddot{e} = \ddot{\theta} - \ddot{\phi} $ where $\ddot{\theta} = u$.
+
+Thus for our LQR framework, we need to find $A \in \mathbb{M}_{n,n}$ and $B \in \mathbb{M}_{n,m}$ that verify our equation (1), for simplification we will pose $m=n$.
+
+Thus our equation (1) become in our practical case :
+
+
+$$
+\begin{equation} 
+
+\begin{pmatrix}
+\ddot{e} \\
+\dot{e} \\
+\end{pmatrix} =
+
+\begin{pmatrix}
+0 & 0 \\
+1 & 0 \\
+\end{pmatrix}
+
+\begin{pmatrix}
+\dot{e} \\
+e \\
+\end{pmatrix}
+
++
+
+\begin{pmatrix}
+1 & 0 \\
+0 & 0 \\
+\end{pmatrix}
+
+\begin{pmatrix}
+\dot{u} \\
+u \\
+\end{pmatrix}
+
+\end{equation} 
+$$
