@@ -70,9 +70,9 @@ e \\
 \end{equation} 
 $$
 
-where $ e = \theta - \phi $.
+where $ e = \theta - \varphi $.
 
-From this we deduce that $\dot{e} = \dot{\theta} - \dot{\phi} $ and $ \ddot{e} = \ddot{\theta} - \ddot{\phi} $ where $\ddot{\theta} = u$.
+From this it follows that $\dot{e} = \dot{\theta} - \dot{\varphi} $ and $ \ddot{e} = \ddot{\theta} - \ddot{\varphi} $ where $\ddot{\theta} = u$.
 
 Thus for our LQR framework, we need to find $A \in \mathbb{M}_{n,n}$ and $B \in \mathbb{M}_{n,m}$ that verify our equation (1), for simplification we will pose $m=n$.
 

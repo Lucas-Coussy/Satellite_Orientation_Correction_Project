@@ -85,12 +85,72 @@ $$
 $$
 Which we can simplify by dividing by $m$ on both sides of the first equation
 $$ 
-\begin{equation*}
+\begin{equation}
     \begin{cases}
         - \frac{M}{r^{2}}G =  \frac{d^{2}r}{dt^{2}} - r(\frac{d\varphi}{dt})^{2} \\
         0 =  2 \frac{dr}{dt} \cdot \frac{d\varphi}{dt}  + r \cdot \frac{d^{2}\varphi}{dt^{2}} \\
     \end{cases}
-\end{equation*}
+\end{equation}
 $$
 
 Then a first thing to notice is that the second equation of our system is the derivative of $ r^{2} \frac{d\varphi}{dt} $, we thus deduce that that quantity is equal to a constant $c \in \mathbb{R}$.
+
+Then we need to tackle the first equation of our system so as to obtain a classic second order differential equation. For this, we will first need to notice that our $r$ that was until now a function of $t$ can also be seen as a function of $\varphi$, indeed if we see the solution of this system of differential equation as an orbit, it is quite obvious we can associate to every value of $\varphi$ a unique value of $r$.
+Building from this, we define the function $u$ such that $u(\varphi) = \frac{1}{r(\varphi)}$ and notice the astuce of writing $\varphi$ as a function of $t$ then we can rewrite :
+
+$$ 
+\begin{equation*}
+    \begin{align*}
+    \frac{dr}{dt} &= \frac{dr}{d\varphi} \frac{d\varphi}{dt} \quad [\textit{Chain rule}] \\
+                &= \frac{d\frac{1}{u}}{d\varphi} \frac{d\varphi}{dt} \quad [\textit{by definition of u}] \\
+                &= \frac{du}{d\varphi} (-\frac{1}{u^{2}}) \frac{d\varphi}{dt} \\
+                &= -\frac{du}{d\varphi} c \quad [r^{2} \frac{d\varphi}{dt} = c] \\
+
+    \end{align*}
+\end{equation*}
+$$
+
+We can similarly rewrite $\frac{d^{2}r}{dt^{2}}$ :
+
+$$ 
+\begin{equation*}
+    \begin{align*}
+    \frac{d^{2}r}{dt^{2}} &= \frac{d(-\frac{du}{d\varphi} c)}{dt} \quad [\textit{see the result above on } \frac{dr}{dt}] \\
+                &= -c \frac{d(\frac{du}{d\varphi})}{d\varphi} \frac{d\varphi}{dt} \quad [\textit{Chain rule and linearity of derivation}] \\
+                &= -c \frac{d^{2}u}{d\varphi^{2}} \frac{d\varphi}{dt} \\
+                &= -c^{2} \frac{d^{2}u}{d\varphi^{2}} u^{2} \frac{d\varphi}{dt} \quad [r^{2} \frac{d\varphi}{dt} = c] \\
+
+    \end{align*}
+\end{equation*}
+$$
+
+From this we deduce that $\frac{d^{2}r}{dt^{2}} r^{2} = -c^{2} \frac{d^{2}u}{d\varphi^{2}}$, then we can rewrite our system $(9)$ as such :
+
+$$ 
+\begin{equation}
+    \begin{cases}
+        - M G =  \frac{d^{2}r}{dt^{2}} r^{2} - r^{3} (\frac{d\varphi}{dt})^{2} \\
+        r^{2} \frac{d\varphi}{dt} = c \\
+    \end{cases}
+\end{equation}
+$$
+
+$$ 
+\begin{equation}
+    \begin{cases}
+        - M G =  -c^{2} \frac{d^{2}u}{d\varphi^{2}} - u c^{2}  \\
+        r^{2} \frac{d\varphi}{dt} = c \\
+    \end{cases}
+\end{equation}
+$$
+
+$$ 
+\begin{equation}
+    \begin{cases}
+         \frac{M G}{c^{2}} = \frac{d^{2}u}{d\varphi^{2}} + u  \\
+        r^{2} \frac{d\varphi}{dt} = c \\
+    \end{cases}
+\end{equation}
+$$
+
+Our first equation has turned into a classic second order differential equation whose answer is known.
